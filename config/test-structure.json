@@ -1,0 +1,49 @@
+{
+  "totalQuestions": 100,
+  "batchSize": 20,
+  "regionFocus": "India and World",
+  "sections": [
+    {
+      "id": "national",
+      "name": "National Affairs & Government Schemes",
+      "questionCount": 20,
+      "searchQueryHint": "India cabinet OR parliament OR government scheme OR NITI Aayog OR Supreme Court"
+    },
+    {
+      "id": "international",
+      "name": "International Affairs, Summits & Diplomacy",
+      "questionCount": 15,
+      "searchQueryHint": "international summit OR bilateral agreement OR United Nations OR foreign affairs OR G20 OR BRICS"
+    },
+    {
+      "id": "economy",
+      "name": "Economy, Banking, Finance & Business",
+      "questionCount": 15,
+      "searchQueryHint": "RBI OR India GDP OR SEBI OR banking OR inflation OR budget OR IMF OR World Bank"
+    },
+    {
+      "id": "science_defence",
+      "name": "Science, Technology, Space & Defence",
+      "questionCount": 15,
+      "searchQueryHint": "ISRO OR DRDO OR NASA OR defence exercise OR missile OR satellite OR artificial intelligence"
+    },
+    {
+      "id": "environment",
+      "name": "Environment, Ecology, Climate & Geography",
+      "questionCount": 10,
+      "searchQueryHint": "climate change OR wildlife OR national park OR biodiversity OR COP OR cyclone OR renewable energy"
+    },
+    {
+      "id": "awards_appointments",
+      "name": "Awards, Appointments, Rankings & Obituaries",
+      "questionCount": 10,
+      "searchQueryHint": "award OR appointed OR index ranking OR Nobel OR Padma OR obituary"
+    },
+    {
+      "id": "sports_misc",
+      "name": "Sports, Art, Culture & State News",
+      "questionCount": 15,
+      "searchQueryHint": "cricket OR chess OR badminton OR Olympic OR GI tag OR festival OR state government India"
+    }
+  ]
+}

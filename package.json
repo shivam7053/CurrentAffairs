@@ -1,0 +1,22 @@
+{
+  "name": "current-affairs-auto-test-maker",
+  "version": "1.0.0",
+  "description": "Automated daily Current Affairs 100-MCQ test maker using Node.js, Gemini API (Google Search Grounding), and DOCX export.",
+  "type": "module",
+  "main": "src/cli.js",
+  "scripts": {
+    "generate": "node src/cli.js",
+    "generate:dry-run": "node src/cli.js --dry-run",
+    "schedule": "node src/scheduler.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "docx": "^9.0.0",
+    "dotenv": "^16.4.7",
+    "node-cron": "^3.0.3"
+  }
+}
